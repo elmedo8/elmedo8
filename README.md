@@ -38,12 +38,6 @@ const ahmed = {
 
 ## Featured Projects
 
-<p align="center">
-  <a href="https://github.com/elmedo8/alsalwa-honey"><img src="https://github-readme-stats.vercel.app/api/pin/?username=elmedo8&repo=alsalwa-honey&theme=radical&hide_border=true&bg_color=0d1117" /></a>
-  <a href="https://github.com/elmedo8/findit-ai-api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=elmedo8&repo=findit-ai-api&theme=radical&hide_border=true&bg_color=0d1117" /></a>
-  <a href="https://github.com/elmedo8/attendance_project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=elmedo8&repo=attendance_project&theme=radical&hide_border=true&bg_color=0d1117" /></a>
-</p>
-
 | Project | What it does |
 |---|---|
 | **[Al Salwa Honey](https://github.com/elmedo8/alsalwa-honey)** | Arabic RTL WooCommerce store with a scroll-driven GSAP product hero + a custom branded manager dashboard |
@@ -54,14 +48,14 @@ const ahmed = {
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=elmedo8&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elmedo8&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&langs_count=6" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=elmedo8&theme=radical" />
+</p>
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=elmedo8&theme=radical" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=elmedo8&theme=radical" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=elmedo8&theme=radical&hide_border=true&background=0D1117" />
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=elmedo8&bg_color=0d1117&color=a78bfa&line=f59e0b&point=ffffff&area=true&hide_border=true" />
 </p>
 
 ## Contribution Snake
